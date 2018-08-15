@@ -9,5 +9,5 @@
  - [JS Render Map Event](JS Render Map Event)
 
 ### Tutorials
- - [HTML Marker Icon](HTML Marker Icon)
- - [Image Marker Icon](Image Marker Icon)
+ - [HTML Marker Icon](HTML_Marker_Icon)
+ - [Image Marker Icon](Image_Marker_Icon)
