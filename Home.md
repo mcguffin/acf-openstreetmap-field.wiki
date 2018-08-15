@@ -6,7 +6,9 @@
  - [acf_osm_marker_icon](acf_osm_marker_icon)
 
 ### JS Events
- - [JS Render Map Event](JS_Render_Map_Event)
+ - [acf-osm-map-create](./JS-Event:-Map-Create)
+ - [acf-osm-map-init](JS-Event:-Map-Init)
+ - [acf-osm-map-created](JS-Event:-Map-Created)
 
 ### Tutorials
  - [HTML Marker Icon](HTML_Marker_Icon)
