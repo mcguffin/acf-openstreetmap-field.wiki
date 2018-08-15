@@ -2,7 +2,7 @@ Fires after the map is created and before layers and markers are added.
 
 ```javascript
 (function($){
-    $(document).on('osm-map-init',function( e, map ){
+    $(document).on( 'osm-map-init', function( e, map ){
         // @see https://leafletjs.com/reference-1.3.2.html#map-zoomend
         map.on('zoomlevelschange', function( e ){
             // do something when zoom changed ...
