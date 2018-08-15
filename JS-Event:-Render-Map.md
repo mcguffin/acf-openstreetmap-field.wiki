@@ -1,0 +1,8 @@
+```
+(function($){
+    $(document).on('render-map',function(e,map){
+        // @see https://leafletjs.com/reference-1.3.2.html#map-setzoom
+        map.setZoom(10)
+    });
+})(jQuery)
+```
