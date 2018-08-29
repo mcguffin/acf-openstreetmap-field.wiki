@@ -12,4 +12,4 @@
 
 ### Tutorials
  - [Custom Marker Icon HTML](./HTML-Marker-Icon)
- - [Cusotm Marker Image](./Image-Marker-Icon)
+ - [Custom Marker Image](./Image-Marker-Icon)
