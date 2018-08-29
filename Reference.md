@@ -2,6 +2,7 @@
  - [`acf_osm_marker_html`](./acf_osm_marker_html)
  - [`acf_osm_marker_classname`](./acf_osm_marker_classname)
  - [`acf_osm_marker_icon`](./acf_osm_marker_icon)
+ - [`acf_osm_leaflet_providers`](./acf_osm_leaflet_providers)
 
 ## JS Events
  - [`acf-osm-map-create`](./JS-Event:-Map-Create)
