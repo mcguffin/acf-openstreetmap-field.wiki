@@ -1,5 +1,5 @@
 Fires before a marker is created.  
-Use it to manipulate the marker options or to prevent marker creation.
+Use it to manipulate marker options or to prevent marker creation.
 
 
 ```javascript
