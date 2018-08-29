@@ -39,7 +39,7 @@ add_filter('acf_osm_leaflet_providers', function( $providers ) {
         'url' => 'https://{s}.dr-evil-maps.luna/{x}/{y}/{z}.png?access_token={access_token}',
         'options' => array(
             'attribution' => '&copy; Me and my Mini-Me, 2001',
-            'access_token' => '<Insert Access Token Key Here>',
+            'access_token' => '<Insert Access Token Here>',
         ),
     );
     return $providers;
