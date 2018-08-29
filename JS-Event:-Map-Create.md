@@ -1,4 +1,4 @@
-Fires before a map gets created.
+Fires before a map is created.
 
 
 ```javascript
