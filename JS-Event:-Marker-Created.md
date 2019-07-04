@@ -1,6 +1,6 @@
 Fired after a marker has been created
 
-```
+```javascript
 function($){
     $(document).on( 'acf-osm-map-marker-created', function( e, marker ) {
         // do something with marker
