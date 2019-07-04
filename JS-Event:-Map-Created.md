@@ -1,4 +1,4 @@
-Fires after the map has been successfully rendered.
+Fires after the map with all markers and layers has been successfully rendered.
 
 ```javascript
 (function($){
