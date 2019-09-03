@@ -8,6 +8,7 @@ add_filter('acf_osm_marker_html', function( $html ){
 ```
 
 ### CSS
+Draw a small red Circle:
 ```css
 .my-marker {
     display:block;
@@ -15,5 +16,8 @@ add_filter('acf_osm_marker_html', function( $html ){
     height:20px;
     border-radius:10px;
     border:2px solid #f00;
+    margin-top:-4px;
+    margin-left:-4px;
 }
 ```
+Leaflet marker has a margin top/left of -6px from the map position. We have to subtract another 4px to match the center of the circle with the map position.
