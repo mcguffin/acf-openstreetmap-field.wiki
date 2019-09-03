@@ -9,8 +9,7 @@ add_filter('acf_osm_marker_html', function( $html ){
 
 ### CSS
 ```css
-.my-marker::before {
-    content:'';
+.my-marker {
     display:block;
     width:20px;
     height:20px;
