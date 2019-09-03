@@ -1,5 +1,6 @@
 Hi There!
 
 ## Contents
- 1. [Reference](Reference)
- 2. [Tutorials](Tutorials)
+ 1. [Usage](Usage)
+ 2. [Reference](Reference)
+ 3. [Tutorials](Tutorials)
