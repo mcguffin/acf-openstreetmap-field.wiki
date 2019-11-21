@@ -70,7 +70,7 @@ The PLugin includes ready to use the [Leaflet](https://leafletjs.com/) library w
 
 `layers` holds the provider identifiers used by Leaflet Providers. You can pass these values directly to `L.tileLayer.provider( providerKey, options )`.
 
-`address`, `lat, `lng` are kept to maintain compatibility with the ACF Google Map Field, in case you ever want to switch back. `address` always holds the label of the first marker (if present).
+`address`, `lat`, `lng` are kept to maintain compatibility with the ACF Google Map Field, in case you ever want to switch back. `address` always holds the label of the first marker (if present).
 
 Leaflet Map
 -----------
