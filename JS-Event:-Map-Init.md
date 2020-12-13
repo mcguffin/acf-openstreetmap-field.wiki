@@ -2,7 +2,7 @@ Fires after the leaflet map is created and before layers and markers are added.
 
 ```javascript
 (function($){
-    $(document).on( 'osm-map-init', function( e ){
+    $(document).on( 'acf-osm-map-init', function( e ){
         var map = e.detail;
         if ( something_is_wrong() ) {
             // don't init map
@@ -20,7 +20,7 @@ Fires after the leaflet map is created and before layers and markers are added.
 
 ```javascript
 (function($){
-    $(document).on( 'osm-map-init', function( e, map ){
+    $(document).on( 'acf-osm-map-init', function( e, map ){
         if ( something_is_wrong() ) {
             // don't init map
             e.preventDefault();
