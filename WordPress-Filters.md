@@ -7,7 +7,7 @@ Filter init options for leaflet geocoder (JS).
 ### Example
 ```php
 add_filter('acf_osm_geocoder_options', function( $geocoder_options ) {
-    // Maps follow a colonialistic tradition. Using 19th century language seems more tha appropriate.
+    // Maps and borders have a colonial connotation. Using 19th century language seems more than appropriate.
     $geocoder_options['errorMessage'] = __('Sapperlot, es ist entzwei!');
     return $geocoder_options;
 });
