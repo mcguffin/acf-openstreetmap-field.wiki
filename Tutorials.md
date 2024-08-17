@@ -1,2 +1,3 @@
  - [Custom Marker Icon HTML](./HTML-Marker-Icon)
  - [Theme Overrides](./Theme-Overrides)
+ - [Add Custom MapBox Styles](./Custom-Mapbox)
