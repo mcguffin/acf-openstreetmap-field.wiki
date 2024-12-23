@@ -80,6 +80,15 @@ add_filter('acf_osm_leaflet_providers', function( $providers ) {
 });
 ```
 
+## `acf_osm_force_proxy`
+
+Force proxy mode for all tile providers. (@see [Map Proxy](./The-Map-Proxy))
+
+### Example
+```php
+add_filter( 'acf_osm_force_proxy', '__return_true' );
+```
+
 ## `acf_osm_marker_classname`
 
 Filters the markers class name.
