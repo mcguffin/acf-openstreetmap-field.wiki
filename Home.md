@@ -7,3 +7,4 @@ Hi There!
     - [Theme Overrides](./Theme-Overrides)
  3. [WordPress Filter Reference](WordPress-Filters)
  4. [JS Event Reference](JS-Events)
+ 5. [The Map Proxy](./The-Map-Proxy)
