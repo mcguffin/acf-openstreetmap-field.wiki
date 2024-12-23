@@ -36,4 +36,4 @@ wp map-proxy configure
 
 
 ### Multisite
-In Multisites the default proxy settings (from the main blog) are saved in `wp-content/maps/acf-osm-proxy-config.php`. Each blog may override the settings individually. 
+In Multisites the default proxy settings (from the main blog) are saved in `wp-content/maps/acf-osm-proxy-config.php`. Each blog may override the settings individually in its own upload directory. 
