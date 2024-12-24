@@ -30,7 +30,7 @@ Raw Data
 
 Raw Data provides you the possibility to use a map library of your choice in the frontend. You can use any lib out there like [mapbox](https://www.mapbox.com/), [OpenLayers](https://openlayers.org/) or fall back to GoogleMaps. 
 
-The PLugin includes ready to use the [Leaflet](https://leafletjs.com/) library with [Leaflet Providers](https://github.com/leaflet-extras/leaflet-providers) and [Leaflet Control Geocoder](https://github.com/perliedman/leaflet-control-geocoder).
+The Plugin includes the [Leaflet](https://leafletjs.com/) library with a modified version of [Leaflet Providers](https://github.com/leaflet-extras/leaflet-providers) and [Leaflet Control Geocoder](https://github.com/perliedman/leaflet-control-geocoder).
 
 ### Getting started with Leaflet
  - [Leaflet Quick Start](https://leafletjs.com/examples/quick-start/)
@@ -75,4 +75,4 @@ The PLugin includes ready to use the [Leaflet](https://leafletjs.com/) library w
 Leaflet Map
 -----------
 
-If want to leave the Leaflet map intact and just add some – for example – additional navigation you might want to use the JS-Events described on the [Reference Page](Reference). 
+If want to leave the Leaflet map intact and just add some – for example – additional navigation you might want to use the JS-Events described on the [Reference Page](JS-Events). 
